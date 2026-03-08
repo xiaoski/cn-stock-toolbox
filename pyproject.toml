@@ -1,0 +1,21 @@
+[project]
+name = "cn-stock-toolbox"
+version = "0.1.0"
+description = "cn-stock-toolbox - A-share query and portfolio management tool"
+requires-python = ">=3.9"
+authors = [
+    { name = "xiaoski", homepage = "https://github.com/xiaoski" }
+]
+dependencies = [
+    "baostock>=0.8.8",
+]
+
+[project.urls]
+Homepage = "https://github.com/xiaoski/cn-stock-toolbox"
+Repository = "https://github.com/xiaoski/cn-stock-toolbox"
+
+[project.optional-dependencies]
+dev = []
+
+[tool.uv]
+managed = true
